@@ -5,6 +5,11 @@ Ideally, every time one moves a piece, we deal with converting that to a circuit
 <br>eval game at location
 <br>update pieces</p>
 
+<p>rotPiece()
+<br>rot piece in current game
+<br>eval game at piece location
+<br>update pieces</p>
+
 <p>movePiece()
 <br>remove piece from location
 <br>add old piece at location
